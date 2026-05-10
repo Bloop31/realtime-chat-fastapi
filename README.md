@@ -1,11 +1,11 @@
-# 🚀 Real-Time Chat Application using FastAPI & WebSockets
+#  Real-Time Chat Application using FastAPI & WebSockets
 
 A modern real-time chat application built using **FastAPI**, **WebSockets**, and **Vanilla JavaScript**.  
 This project demonstrates asynchronous backend communication, real-time message broadcasting, and WebSocket-based client-server interaction.
 
 ---
 
-## 📌 Features
+##  Features
 
 - ⚡ Real-time messaging using WebSockets
 - 👥 Multiple client support
@@ -15,20 +15,6 @@ This project demonstrates asynchronous backend communication, real-time message 
 - 📡 Persistent WebSocket connection
 - 🛠 Beginner-friendly project structure
 - 🚀 Ready for Docker & Deployment
-
----
-
-## 🖼 Project Preview
-
-> Add screenshots inside a `screenshots/` folder and update paths below.
-
-### Chat Interface
-
-![Chat UI](screenshots/chat-ui.png)
-
-### Multi-User Communication
-
-![Multi User Chat](screenshots/multi-user-chat.png)
 
 ---
 
