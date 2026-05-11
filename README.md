@@ -7,18 +7,18 @@ This project demonstrates asynchronous backend communication, real-time message 
 
 ##  Features
 
-- ⚡ Real-time messaging using WebSockets
-- 👥 Multiple client support
-- 🔄 Instant message broadcasting
-- 🧠 Asynchronous FastAPI backend
-- 🎨 Clean and responsive UI
-- 📡 Persistent WebSocket connection
-- 🛠 Beginner-friendly project structure
-- 🚀 Ready for Docker & Deployment
+-  Real-time messaging using WebSockets
+-  Multiple client support
+-  Instant message broadcasting
+-  Asynchronous FastAPI backend
+-  Clean and responsive UI
+-  Persistent WebSocket connection
+-  Beginner-friendly project structure
+-  Ready for Docker & Deployment
 
 ---
 
-# 🏗 Project Structure
+#  Project Structure
 
 ```bash
 realtime-chat-fastapi/
